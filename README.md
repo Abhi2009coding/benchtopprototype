@@ -3,9 +3,9 @@ Thermistor-based temperature monitoring with a Wi-Fi web dashboard, real-time ch
 
 ## Overview
 This firmware reads an NTC thermistor using the XIAO ESP32-C3 ADC (A0), converts ADC readings to temperature using a Beta/Steinhart-style equation, and serves a mobile-friendly dashboard over Wi-Fi. The dashboard shows:
-- Current temperature in **°F (primary)** and **°C (secondary)**
+- Current temperature in **°C (primary)** and **°F (secondary)**
 - Real-time trend chart (Chart.js)
-- Temperature change (Δ°F) relative to the previous reading
+- Temperature change (Δ°C) relative to the previous reading
 - Alert state + on-screen warning text
 
 When the temperature changes by ≥ **±1.0°C** relative to the previous reading, the device triggers a **5-second** physical alarm (buzzer + LED). The webpage also displays an alert status and can flash/vibrate the phone (browser permitting).
